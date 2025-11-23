@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Апогей - Техподдержка 1С</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="container">
+                <div class="navbar-brand">
+                    <span class="logo">A</span>
+                    <span class="brand-name">Апогей</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#" class="nav-link active" data-page="home">Главная</a></li>
+                    <li><a href="#" class="nav-link" data-page="about">О нас</a></li>
+                    <li><a href="#" class="nav-link" data-page="vacancies">Вакансии</a></li>
+                    <li><a href="#" class="nav-link" data-page="news">Новости</a></li>
+                    <li><a href="#" class="nav-link" data-page="achievements">Достижения</a></li>
+                    <li><a href="#" class="nav-link" data-page="reviews">Отзывы</a></li>
+                    <li><a href="#" class="nav-link" data-page="tour">Тур самоопределения</a></li>
+                    <li><a href="#" class="nav-link" data-page="simulator">Симулятор 1С</a></li>
+                    <li><a href="#" class="nav-link" data-page="profile">Мой Апогей</a></li>
+                </ul>
+                <button class="logout-btn">Выход</button>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main id="content" class="main-content">
+            <!-- Home Page -->
+            <section id="home" class="page active">
+                <div class="hero">
+                    <div class="container">
+                        <div class="hero-content">
+                            <h1>№1 техподдержка<br><span class="highlight">1С для бухгалтера</span></h1>
+                            <p>Обслуживаем более 3000 государственных учреждений от Калининграда до Камчатки</p>
+                            <div class="hero-buttons">
+                                <button class="btn btn-primary" onclick="navigateTo('vacancies')">Смотреть вакансии →</button>
+                                <button class="btn btn-secondary" onclick="navigateTo('tour')">Пройти тур самоопределения</button>
+                            </div>
+                        </div>
+                        <div class="hero-image">
+                            <div class="placeholder-image">Изображение компании</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="metrics">
+                    <div class="container">
+                        <div class="metric-card">
+                            <div class="metric-number">3229+</div>
+                            <p>государственных учреждений</p>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-number">90%</div>
+                            <p>задач решены в первые 24 часа</p>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-number">506K+</div>
+                            <p>задач решено за 12 месяцев</p>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-number">550+</div>
+                            <p>сотрудников в 6 городах</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mission">
+                    <div class="container">
+                        <h2>Наша миссия</h2>
+                        <div class="mission-cards">
+                            <div class="card">
+                                <div class="icon">⚡</div>
+                                <h3>Помогать бухгалтерам</h3>
+                                <p>Делать сложную и долгую работу в программах 1С эффективно, используя экспертные знания</p>
+                            </div>
+                            <div class="card">
+                                <div class="icon">👥</div>
+                                <h3>Работать везде</h3>
+                                <p>Помогаем вечерами и в выходные, работаем по всем часовых поясах России</p>
+                            </div>
+                            <div class="card">
+                                <div class="icon">📈</div>
+                                <h3>Высокие компетенции</h3>
+                                <p>Обладаем высочайшими компетенциями в бухучете и никода не схемим "я не бухгалтер"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cta-section">
+                    <div class="container">
+                        <h2>Готовы присоединиться к команде?</h2>
+                        <p>Пройдите тур самоопределения и узнайте, какая специальность вам подходит</p>
+                        <button class="btn btn-primary btn-large" onclick="navigateTo('tour')">Начать тур</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Page -->
+            <section id="about" class="page">
+                <div class="container">
+                    <h1>О компании</h1>
+                    <div class="about-content">
+                        <div class="about-text">
+                            <h2>Наша история</h2>
+                            <p>Компания "Апогей" - это №1 техподдержка 1С для государственных учреждений России. Мы обслуживаем более 3229 государственных организаций от Калининграда до Камчатки.</p>
+                            <p>Наша миссия - помогать бухгалтерам делать сложную и долгую работу в программах 1С эффективно, используя наши экспертные знания и опыт.</p>
+                        </div>
+                        <div class="about-image placeholder-image">Офис компании</div>
+                    </div>
+
+                    <h2>Наши офисы</h2>
+                    <div class="offices-grid">
+                        <div class="office-card">
+                            <h3>Красноярск</h3>
+                            <p>Главный офис</p>
+                        </div>
+                        <div class="office-card">
+                            <h3>Краснодар</h3>
+                            <p>Региональный офис</p>
+                        </div>
+                        <div class="office-card">
+                            <h3>Владивосток</h3>
+                            <p>Региональный офис</p>
+                        </div>
+                        <div class="office-card">
+                            <h3>Самара</h3>
+                            <p>Региональный офис</p>
+                        </div>
+                        <div class="office-card">
+                            <h3>Екатеринбург</h3>
+                            <p>Региональный офис</p>
+                        </div>
+                        <div class="office-card">
+                            <h3>Иркутск</h3>
+                            <p>Региональный офис</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Vacancies Page -->
+            <section id="vacancies" class="page">
+                <div class="container">
+                    <h1>Вакансии</h1>
+                    <div class="vacancies-grid">
+                        <div class="vacancy-card">
+                            <h3>Аналитик 1С:БГУ</h3>
+                            <p>Требуется опыт работы с 1С:БГУ не менее 2 лет</p>
+                            <div class="vacancy-meta">
+                                <span>Красноярск</span>
+                                <span>Полный день</span>
+                            </div>
+                            <button class="btn btn-primary" onclick="alert('Форма подачи заявки')">Подать заявку</button>
+                        </div>
+                        <div class="vacancy-card">
+                            <h3>Эксперт 1С:ЗиКГУ</h3>
+                            <p>Требуется опыт работы с 1С:ЗиКГУ не менее 3 лет</p>
+                            <div class="vacancy-meta">
+                                <span>Краснодар</span>
+                                <span>Полный день</span>
+                            </div>
+                            <button class="btn btn-primary" onclick="alert('Форма подачи заявки')">Подать заявку</button>
+                        </div>
+                        <div class="vacancy-card">
+                            <h3>Ведущий аналитик 1С</h3>
+                            <p>Требуется опыт работы с 1С не менее 5 лет</p>
+                            <div class="vacancy-meta">
+                                <span>Владивосток</span>
+                                <span>Полный день</span>
+                            </div>
+                            <button class="btn btn-primary" onclick="alert('Форма подачи заявки')">Подать заявку</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- News Page -->
+            <section id="news" class="page">
+                <div class="container">
+                    <h1>Новости</h1>
+                    <div class="news-grid">
+                        <div class="news-card">
+                            <p class="news-date">15 января 2025</p>
+                            <h3>Открытие нового офиса в Санкт-Петербурге</h3>
+                            <p>Компания Апогей расширяет свою географию и открывает офис в Санкт-Петербурге</p>
+                            <a href="#" class="read-more">Читать далее →</a>
+                        </div>
+                        <div class="news-card">
+                            <p class="news-date">10 января 2025</p>
+                            <h3>Достижение 500 000 решенных задач</h3>
+                            <p>Компания достигла исторического рубежа в 500 000 решенных задач за год</p>
+                            <a href="#" class="read-more">Читать далее →</a>
+                        </div>
+                        <div class="news-card">
+                            <p class="news-date">5 января 2025</p>
+                            <h3>Новая версия системы поддержки</h3>
+                            <p>Запущена новая версия системы с улучшенным интерфейсом и функциональностью</p>
+                            <a href="#" class="read-more">Читать далее →</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Achievements Page -->
+            <section id="achievements" class="page">
+                <div class="container">
+                    <h1>Достижения</h1>
+                    <div class="achievements-grid">
+                        <div class="achievement-card">
+                            <div class="achievement-number">3229+</div>
+                            <p>Государственных учреждений обслуживаем</p>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-number">90%</div>
+                            <p>Задач решены в первые 24 часа</p>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-number">506K+</div>
+                            <p>Задач решено за 12 месяцев</p>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-number">#7</div>
+                            <p>Место среди 6800 официальных партнеров 1С</p>
+                        </div>
+                    </div>
+                    <h2>Награды и признание</h2>
+                    <ul class="awards-list">
+                        <li>✓ Лучший партнер 1С по технической поддержке</li>
+                        <li>✓ Сертифицированный партнер 1С высшего уровня</li>
+                        <li>✓ Лидер по количеству решенных задач</li>
+                        <li>✓ Награда за инновации в сфере 1С</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Reviews Page -->
+            <section id="reviews" class="page">
+                <div class="container">
+                    <h1>Отзывы сотрудников</h1>
+                    <div class="reviews-grid">
+                        <div class="review-card">
+                            <div class="reviewer-info">
+                                <div class="reviewer-avatar">И</div>
+                                <div>
+                                    <p class="reviewer-name">Иван Петров</p>
+                                    <p class="reviewer-role">Аналитик 1С:БГУ</p>
+                                </div>
+                            </div>
+                            <div class="rating">★★★★★</div>
+                            <p>"Компания Апогей - это высокопрофессиональная команда, которая реально помогает решать сложные задачи."</p>
+                        </div>
+                        <div class="review-card">
+                            <div class="reviewer-info">
+                                <div class="reviewer-avatar">М</div>
+                                <div>
+                                    <p class="reviewer-name">Мария Сидорова</p>
+                                    <p class="reviewer-role">Эксперт 1С:ЗиКГУ</p>
+                                </div>
+                            </div>
+                            <div class="rating">★★★★★</div>
+                            <p>"Прекрасная атмосфера в коллективе, все всегда готовы помочь и советы дать."</p>
+                        </div>
+                        <div class="review-card">
+                            <div class="reviewer-info">
+                                <div class="reviewer-avatar">А</div>
+                                <div>
+                                    <p class="reviewer-name">Александр Ковалев</p>
+                                    <p class="reviewer-role">Ведущий аналитик 1С</p>
+                                </div>
+                            </div>
+                            <div class="rating">★★★★★</div>
+                            <p>"Отличные условия работы, справедливая заработная плата и возможности развития."</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tour Page -->
+            <section id="tour" class="page">
+                <div class="container">
+                    <h1>Тур самоопределения</h1>
+                    <p>Пройдите 10 вопросов и узнайте, какая специальность вам подходит</p>
+                    <div class="tour-container">
+                        <h2>Геймифицированное дерево специальностей</h2>
+                        <p>Интерактивное дерево специальностей с визуализацией прогресса.</p>
+                        <div class="tour-levels">
+                            <div class="level">
+                                <h3>Уровень 1: Основы</h3>
+                                <p>Познакомление с базовыми концепциями</p>
+                            </div>
+                            <div class="level">
+                                <h3>Уровень 2: Основные навыки</h3>
+                                <p>Практические умения</p>
+                            </div>
+                            <div class="level">
+                                <h3>Уровень 3: Профессиональные компетенции</h3>
+                                <p>Определение вашей специальности</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-large">Начать тур (планируется)</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Simulator Page -->
+            <section id="simulator" class="page">
+                <div class="container">
+                    <h1>Симулятор 1С</h1>
+                    <p>Решайте реальные задачи и отрабатывайте свои навыки</p>
+                    <div class="simulator-grid">
+                        <div class="problem-card">
+                            <h3>Проблема с балансом</h3>
+                            <span class="difficulty easy">Легкая</span>
+                            <span class="points">10 точек</span>
+                            <button class="btn btn-primary">Начать</button>
+                        </div>
+                        <div class="problem-card">
+                            <h3>Настройка налогов</h3>
+                            <span class="difficulty medium">Средняя</span>
+                            <span class="points">25 точек</span>
+                            <button class="btn btn-primary">Начать</button>
+                        </div>
+                        <div class="problem-card">
+                            <h3>Оптимизация базы</h3>
+                            <span class="difficulty hard">Сложная</span>
+                            <span class="points">50 точек</span>
+                            <button class="btn btn-primary">Начать</button>
+                        </div>
+                    </div>
+                    <h2>Лидерборд</h2>
+                    <div class="leaderboard">
+                        <div class="leaderboard-item">
+                            <span>1. Николай Ковалев</span>
+                            <span class="points">300 точек</span>
+                        </div>
+                        <div class="leaderboard-item">
+                            <span>2. Елена Иванова</span>
+                            <span class="points">200 точек</span>
+                        </div>
+                        <div class="leaderboard-item">
+                            <span>3. Дмитрий Сергеев</span>
+                            <span class="points">100 точек</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Profile Page -->
+            <section id="profile" class="page">
+                <div class="container">
+                    <h1>Мой профиль</h1>
+                    <div class="profile-content">
+                        <div class="profile-main">
+                            <div class="profile-card">
+                                <h2>Личная информация</h2>
+                                <div class="form-group">
+                                    <label>Имя</label>
+                                    <input type="text" placeholder="Ваше имя" disabled>
+                                </div>
+                                <div class="form-group">
+                                    <label>Email</label>
+                                    <input type="email" placeholder="your@email.com" disabled>
+                                </div>
+                            </div>
+                            <div class="profile-card">
+                                <h2>Мои заявки</h2>
+                                <p>Вы еще не подали заявки на вакансии</p>
+                                <button class="btn btn-primary" onclick="navigateTo('vacancies')">Посмотреть вакансии</button>
+                            </div>
+                        </div>
+                        <div class="profile-stats">
+                            <div class="stat">
+                                <div class="stat-number">0</div>
+                                <p>Отправленных заявок</p>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">0</div>
+                                <p>Пройденных тестов</p>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">0</div>
+                                <p>Полученных точек</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h3>Апогей</h3>
+                        <p>№1 техподдержка 1С для бухгалтера государственных учреждений</p>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Компания</h3>
+                        <ul>
+                            <li><a href="#">О нас</a></li>
+                            <li><a href="#">Достижения</a></li>
+                            <li><a href="#">Новости</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Карьера</h3>
+                        <ul>
+                            <li><a href="#">Вакансии</a></li>
+                            <li><a href="#">Тур самоопределения</a></li>
+                            <li><a href="#">Симулятор 1С</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Контакты</h3>
+                        <ul>
+                            <li>📞 8-800-200-8089</li>
+                            <li>📧 info@apogey.ru</li>
+                            <li>📍 Красноярск, Россия</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Компания "Апогей". Все права защищены.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
